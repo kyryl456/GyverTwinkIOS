@@ -24,25 +24,37 @@ Native SwiftUI iPhone client and patched ESP8266 firmware for GyverTwink.
 - Effect selection uses `[4, 0, effectIndex]`; response returns favorite, scale and speed.
 - Effect parameters use `[4, 1|2|3, value]`.
 
-## Open in Xcode
+## Download and sideload
 
-Open `GyverTwink.xcodeproj`, select an iPhone simulator or a connected iPhone, set your signing Team, then build. The app requests Local Network permission at first discovery.
+Download the latest [GyverTwink.ipa](https://github.com/kyryl456/GyverTwinkIOS/releases/latest/download/GyverTwink.ipa).
+The IPA is **unsigned** and has no provisioning profile, so it cannot be installed
+by opening it in Files. Sign and install it with a sideloading tool such as
+[Sideloadly](https://sideloadly.io/) or [AltStore](https://altstore.io/).
 
-## Build with xtool
+### Sideloadly (Windows or Mac)
 
-From this directory, build the iOS app with:
+1. Install Sideloadly from its [official site](https://sideloadly.io/).
+2. Connect the iPhone to your computer, unlock it, and tap **Trust This Computer**
+   if prompted.
+3. Open Sideloadly, choose the downloaded `GyverTwink.ipa`, enter your Apple ID,
+   and click **Start**. Sideloadly signs the app for your device and installs it.
+4. If iOS asks, enable Developer Mode as described below, then retry installation.
+5. After installation, open GyverTwink and allow Local Network access when asked.
 
-```sh
-xtool dev build
-```
+A free Apple ID signing usually expires after 7 days; refresh/reinstall the app
+with the sideloading tool when needed. A paid Apple Developer account provides a
+longer signing period.
 
-To install and run it on a connected iPhone over USB:
+### Enable Developer Mode (iOS 16 and later)
 
-```sh
-xtool dev run --usb
-```
+1. On the iPhone, open **Settings → Privacy & Security → Developer Mode** and
+   turn it on. The setting may appear after the iPhone has been paired with a
+   computer or an installation has been attempted.
+2. Tap **Restart** and wait for the iPhone to reboot.
+3. Confirm **Turn On** in the post-restart prompt and enter the iPhone passcode.
 
-Device deployment may require signing setup with `xtool setup`. This source package does not include a signed IPA or provisioning profile.
+Developer Mode permits locally installed development-signed apps to run. Only
+install IPAs from sources you trust. See [Apple's Developer Mode guide](https://developer.apple.com/documentation/xcode/enabling-developer-mode-on-a-device).
 
 ## First test
 
