@@ -1,0 +1,12 @@
+.DS_Store
+.bsp/
+.build/
+DerivedData/
+Packages/
+xcuserdata/
+.swiftpm/
+.swiftpm/configuration/registries.json
+.swiftpm/xcode/package.xcworkspace/contents.xcworkspacedata
+xtool/
+*.ipa
+

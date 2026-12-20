@@ -1,0 +1,56 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {};
+	objectVersion = 56;
+	objects = {
+/* Begin PBXProject section */
+		900000000000000000000001 /* Project object */ = {isa = PBXProject; attributes = {BuildIndependentTargetsInParallel = YES; LastUpgradeCheck = 1500; TargetAttributes = {E10000000000000000000001 = {CreatedOnToolsVersion = 15.0; }; }; }; buildConfigurationList = F10000000000000000000003 /* Build configuration list for PBXProject "GyverTwink" */; compatibilityVersion = "Xcode 14.0"; developmentRegion = en; hasScannedForEncodings = 0; knownRegions = (en, Base, ); mainGroup = D10000000000000000000001; productRefGroup = D10000000000000000000003 /* Products */; projectDirPath = ""; projectRoot = ""; targets = (E10000000000000000000001 /* GyverTwink */, ); };
+/* End PBXProject section */
+/* Begin PBXBuildFile section */
+		A10000000000000000000001 /* GyverTwinkApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000001 /* GyverTwinkApp.swift */; };
+		A10000000000000000000002 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000002 /* ContentView.swift */; };
+		A10000000000000000000003 /* GyverTwinkController.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000003 /* GyverTwinkController.swift */; };
+		A10000000000000000000004 /* CameraCalibrationManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000006 /* CameraCalibrationManager.swift */; };
+		A10000000000000000000005 /* GyverTwinkCalibrationAlgorithm.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000007 /* GyverTwinkCalibrationAlgorithm.swift */; };
+/* End PBXBuildFile section */
+/* Begin PBXFileReference section */
+		B10000000000000000000001 /* GyverTwinkApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GyverTwinkApp.swift; sourceTree = "<group>"; };
+		B10000000000000000000002 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		B10000000000000000000003 /* GyverTwinkController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GyverTwinkController.swift; sourceTree = "<group>"; };
+		B10000000000000000000004 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		B10000000000000000000005 /* GyverTwink.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = GyverTwink.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		B10000000000000000000006 /* CameraCalibrationManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraCalibrationManager.swift; sourceTree = "<group>"; };
+		B10000000000000000000007 /* GyverTwinkCalibrationAlgorithm.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GyverTwinkCalibrationAlgorithm.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+/* Begin PBXFrameworksBuildPhase section */
+		C10000000000000000000001 /* Frameworks */ = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXFrameworksBuildPhase section */
+/* Begin PBXGroup section */
+		D10000000000000000000001 = {isa = PBXGroup; children = (D10000000000000000000002 /* GyverTwink */, D10000000000000000000003 /* Products */, ); sourceTree = "<group>"; };
+		D10000000000000000000002 /* GyverTwink */ = {isa = PBXGroup; path = GyverTwink; sourceTree = "<group>"; children = (D10000000000000000000004 /* App */, D10000000000000000000005 /* Core */, D10000000000000000000006 /* Resources */, ); };
+		D10000000000000000000003 /* Products */ = {isa = PBXGroup; name = Products; sourceTree = "<group>"; children = (B10000000000000000000005 /* GyverTwink.app */, ); };
+		D10000000000000000000004 /* App */ = {isa = PBXGroup; path = App; sourceTree = "<group>"; children = (B10000000000000000000001 /* GyverTwinkApp.swift */, B10000000000000000000002 /* ContentView.swift */, ); };
+		D10000000000000000000005 /* Core */ = {isa = PBXGroup; path = Core; sourceTree = "<group>"; children = (B10000000000000000000003 /* GyverTwinkController.swift */, B10000000000000000000006 /* CameraCalibrationManager.swift */, B10000000000000000000007 /* GyverTwinkCalibrationAlgorithm.swift */, ); };
+		D10000000000000000000006 /* Resources */ = {isa = PBXGroup; path = Resources; sourceTree = "<group>"; children = (B10000000000000000000004 /* Info.plist */, ); };
+/* End PBXGroup section */
+/* Begin PBXNativeTarget section */
+		E10000000000000000000001 /* GyverTwink */ = {isa = PBXNativeTarget; buildConfigurationList = F10000000000000000000004 /* Build configuration list for PBXNativeTarget "GyverTwink" */; buildPhases = (E10000000000000000000002 /* Sources */, C10000000000000000000001 /* Frameworks */, E10000000000000000000003 /* Resources */, ); buildRules = (); dependencies = (); name = GyverTwink; productName = GyverTwink; productReference = B10000000000000000000005 /* GyverTwink.app */; productType = "com.apple.product-type.application"; };
+/* End PBXNativeTarget section */
+/* Begin PBXResourcesBuildPhase section */
+		E10000000000000000000003 /* Resources */ = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXResourcesBuildPhase section */
+/* Begin PBXSourcesBuildPhase section */
+		E10000000000000000000002 /* Sources */ = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (A10000000000000000000001 /* GyverTwinkApp.swift in Sources */, A10000000000000000000002 /* ContentView.swift in Sources */, A10000000000000000000003 /* GyverTwinkController.swift in Sources */, A10000000000000000000004 /* CameraCalibrationManager.swift in Sources */, A10000000000000000000005 /* GyverTwinkCalibrationAlgorithm.swift in Sources */, ); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXSourcesBuildPhase section */
+/* Begin XCBuildConfiguration section */
+		F10000000000000000000001 /* Debug */ = {isa = XCBuildConfiguration; buildSettings = {ALWAYS_SEARCH_USER_PATHS = NO; ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES; CLANG_ENABLE_MODULES = YES; CURRENT_PROJECT_VERSION = 1; GENERATE_INFOPLIST_FILE = NO; INFOPLIST_FILE = GyverTwink/Resources/Info.plist; IPHONEOS_DEPLOYMENT_TARGET = 16.0; MARKETING_VERSION = 0.1.0; PRODUCT_BUNDLE_IDENTIFIER = com.kryx.gyvertwink; PRODUCT_NAME = "$(TARGET_NAME)"; SDKROOT = iphoneos; SWIFT_EMIT_LOC_STRINGS = YES; SWIFT_VERSION = 5.0; TARGETED_DEVICE_FAMILY = "1,2"; };
+		F10000000000000000000002 /* Release */ = {isa = XCBuildConfiguration; buildSettings = {ALWAYS_SEARCH_USER_PATHS = NO; ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES; CLANG_ENABLE_MODULES = YES; CURRENT_PROJECT_VERSION = 1; GENERATE_INFOPLIST_FILE = NO; INFOPLIST_FILE = GyverTwink/Resources/Info.plist; IPHONEOS_DEPLOYMENT_TARGET = 16.0; MARKETING_VERSION = 0.1.0; PRODUCT_BUNDLE_IDENTIFIER = com.kryx.gyvertwink; PRODUCT_NAME = "$(TARGET_NAME)"; SDKROOT = iphoneos; SWIFT_EMIT_LOC_STRINGS = YES; SWIFT_VERSION = 5.0; TARGETED_DEVICE_FAMILY = "1,2"; };
+/* End XCBuildConfiguration section */
+/* Begin XCConfigurationList section */
+		F10000000000000000000003 /* Build configuration list for PBXProject "GyverTwink" */ = {isa = XCConfigurationList; buildConfigurations = (F10000000000000000000001 /* Debug */, F10000000000000000000002 /* Release */, ); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		F10000000000000000000004 /* Build configuration list for PBXNativeTarget "GyverTwink" */ = {isa = XCConfigurationList; buildConfigurations = (F10000000000000000000001 /* Debug */, F10000000000000000000002 /* Release */, ); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+/* End XCConfigurationList section */
+	};
+	rootObject = 900000000000000000000001 /* Project object */;
+}
