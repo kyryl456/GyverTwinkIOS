@@ -24,42 +24,6 @@ Native SwiftUI iPhone client and patched ESP8266 firmware for GyverTwink.
 - Effect selection uses `[4, 0, effectIndex]`; response returns favorite, scale and speed.
 - Effect parameters use `[4, 1|2|3, value]`.
 
-## Установка на iPhone (инструкция на русском)
-
-Скачайте последнюю версию [GyverTwink.ipa](https://github.com/kyryl456/GyverTwinkIOS/releases/latest/download/GyverTwink.ipa).
-Файл **не подписан**, поэтому установить его обычным открытием в приложении
-«Файлы» нельзя. Для установки используйте программу для sideload, например
-[Sideloadly](https://sideloadly.io/) или [AltStore](https://altstore.io/).
-
-### Установка через Sideloadly (Windows или Mac)
-
-1. Скачайте и установите Sideloadly с [официального сайта](https://sideloadly.io/).
-2. Подключите iPhone к компьютеру, разблокируйте его и нажмите «Доверять этому
-   компьютеру», если появится запрос.
-3. Откройте Sideloadly, выберите скачанный `GyverTwink.ipa`, введите Apple ID и
-   нажмите **Start**. Sideloadly подпишет приложение для вашего устройства и
-   установит его.
-4. Если iOS попросит включить режим разработчика, выполните шаги ниже и
-   повторите установку.
-5. Запустите GyverTwink и разрешите доступ к локальной сети для поиска ESP8266.
-
-При бесплатной подписи Apple ID приложение обычно нужно обновлять/переподписывать
-примерно каждые 7 дней через программу sideload. С платной учётной записью
-Apple Developer срок подписи дольше.
-
-### Как включить режим разработчика (iOS 16 и новее)
-
-1. На iPhone откройте **Настройки → Конфиденциальность и безопасность → Режим
-   разработчика** и включите его. Пункт может появиться после подключения
-   устройства к компьютеру или первой попытки установки.
-2. Нажмите **Перезагрузить** и дождитесь перезапуска iPhone.
-3. После перезагрузки подтвердите включение режима разработчика кнопкой
-   **Включить** и введите код-пароль iPhone.
-
-Режим разработчика нужен для запуска локально установленных приложений с
-подписью разработчика. Устанавливайте IPA только из источников, которым доверяете.
-Подробнее — в [инструкции Apple](https://developer.apple.com/documentation/xcode/enabling-developer-mode-on-a-device).
-
 ## Download and sideload
 
 Download the latest [GyverTwink.ipa](https://github.com/kyryl456/GyverTwinkIOS/releases/latest/download/GyverTwink.ipa).
@@ -142,3 +106,39 @@ Preserve the upstream notices in the firmware and dependency folders.
 The original firmware and each bundled dependency retain their respective license
 notices in their source folders. The iOS client is an independent implementation;
 review licensing before redistribution.
+
+## Установка на iPhone (инструкция на русском)
+
+Скачайте последнюю версию [GyverTwink.ipa](https://github.com/kyryl456/GyverTwinkIOS/releases/latest/download/GyverTwink.ipa).
+Файл **не подписан**, поэтому установить его обычным открытием в приложении
+«Файлы» нельзя. Для установки используйте программу для sideload, например
+[Sideloadly](https://sideloadly.io/) или [AltStore](https://altstore.io/).
+
+### Установка через Sideloadly (Windows или Mac)
+
+1. Скачайте и установите Sideloadly с [официального сайта](https://sideloadly.io/).
+2. Подключите iPhone к компьютеру, разблокируйте его и нажмите «Доверять этому
+   компьютеру», если появится запрос.
+3. Откройте Sideloadly, выберите скачанный `GyverTwink.ipa`, введите Apple ID и
+   нажмите **Start**. Sideloadly подпишет приложение для вашего устройства и
+   установит его.
+4. Если iOS попросит включить режим разработчика, выполните шаги ниже и
+   повторите установку.
+5. Запустите GyverTwink и разрешите доступ к локальной сети для поиска ESP8266.
+
+При бесплатной подписи Apple ID приложение обычно нужно обновлять/переподписывать
+примерно каждые 7 дней через программу sideload. С платной учётной записью
+Apple Developer срок подписи дольше.
+
+### Как включить режим разработчика (iOS 16 и новее)
+
+1. На iPhone откройте **Настройки → Конфиденциальность и безопасность → Режим
+   разработчика** и включите его. Пункт может появиться после подключения
+   устройства к компьютеру или первой попытки установки.
+2. Нажмите **Перезагрузить** и дождитесь перезапуска iPhone.
+3. После перезагрузки подтвердите включение режима разработчика кнопкой
+   **Включить** и введите код-пароль iPhone.
+
+Режим разработчика нужен для запуска локально установленных приложений с
+подписью разработчика. Устанавливайте IPA только из источников, которым доверяете.
+Подробнее — в [инструкции Apple](https://developer.apple.com/documentation/xcode/enabling-developer-mode-on-a-device).
